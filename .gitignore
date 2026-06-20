@@ -1,0 +1,16 @@
+/node_modules
+/vendor
+/.env
+/bootstrap/cache/*
+/storage/*.key
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+error_log
+.phpunit.result.cache
+homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
